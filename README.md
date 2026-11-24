@@ -419,7 +419,7 @@ The prototype is the foundation of a gated 90-day pilot. Nothing scales until it
 
 **Soubhagya Raha** · **Laksh Bansal** · **Lipi Khandelwal**
 
-Built for **Meesho DICE Challenge, Season 3** · Problem track: *Reducing RTO: getting more orders delivered*
+Built for the **Meesho DICE Challenge, Season 3** · Problem track: *Reducing RTO: getting more orders delivered*
 
 <br>
 
