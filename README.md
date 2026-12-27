@@ -376,8 +376,8 @@ flowchart TB
 Requires **Node.js 18+** and nothing else: there are zero dependencies.
 
 ```bash
-git clone https://github.com/S-Raha23/Valmo_RTO_Meesho.git
-cd Valmo_RTO_Meesho
+git clone https://github.com/S-Raha23/rto-recovery.git
+cd rto-recovery
 npm start
 ```
 
